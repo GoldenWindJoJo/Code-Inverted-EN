@@ -231,9 +231,9 @@ The mobile Twitter client is a Progressive Web App.
 
 # Abschluss
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_GZLPLYRR"><img src="../X01_Appendix/Img/L12_V1_Bild.jpg" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/6a728de2-7984-42f5-b28d-e2798402f5ae"><img src="../X01_Appendix/Img/L12_V1_Bild.jpg" width="25%"/></a>
   <br>  
-  <a href="http://hdl.handle.net/10900.3/OER_GZLPLYRR"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L12 Addition: Extro</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/6a728de2-7984-42f5-b28d-e2798402f5ae"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L12 Addition: Extro</a>
 </div>
 
 
