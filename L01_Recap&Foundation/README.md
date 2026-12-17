@@ -246,10 +246,10 @@ A trace table allows you to determine and record the state of a program at any p
 
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_UXKQDJEI"><img src="../X01_Appendix/Img/L01_V1_Bild.JPG" width="25%"/></a>  
+  <a href="https://www.zoerr.de/edu-sharing/components/render/e99213f7-b537-46b6-9213-f7b53716b643"><img src="../X01_Appendix/Img/L01_V1_Bild.JPG" width="25%"/></a>  
   <a href="Material/Cows_TraceTable.jpg"><img src="Material/Cows_TraceTable.jpg" width="25%"/></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_UXKQDJEI"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L01 Foundation: Trace Table</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/e99213f7-b537-46b6-9213-f7b53716b643"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L01 Foundation: Trace Table</a>
 </div>
 
 ## Debugger
@@ -260,17 +260,17 @@ Of course, there are technical tools available to automatically generate somethi
 You can use the debugger to hunt for errors. Since we are examining the program while it is running in the browser, it is very convenient that the browser has such a debugger built-in. Our little program doesn't currently have any errors, but we’ll take a look anyway to see if our trace table matches the debugger's results.
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_TVLCUNKX"><img src="../X01_Appendix/Img/L01_V2_Bild.JPG" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/c728b888-8b63-45ca-a8b8-888b6325ca91"><img src="../X01_Appendix/Img/L01_V2_Bild.JPG" width="25%"/></a>
   <br/>
-<a href="http://hdl.handle.net/10900.3/OER_TVLCUNKX"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L01 Foundation: Debugger</a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/c728b888-8b63-45ca-a8b8-888b6325ca91"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L01 Foundation: Debugger</a>
 </div>
 
 ## Activity Diagram
 Here, the Cows program is converted into an activity diagram, with the most important nodes and edges explained along the way.  
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_GWJDCZNL"><img src="../X01_Appendix/Img/L01_V3_Bild.JPG" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/4f1945ee-a951-43bd-9945-eea951c3bd59"><img src="../X01_Appendix/Img/L01_V3_Bild.JPG" width="25%"/></a>
   <a href="Material/Cows_ActivityDiagram.jpg"><img src="Material/Cows_ActivityDiagram.jpg" width="25%"/></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_GWJDCZNL"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L01 Foundation: Activity diagram</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/4f1945ee-a951-43bd-9945-eea951c3bd59"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L01 Foundation: Activity diagram</a>
 </div>
