@@ -200,55 +200,55 @@ The `save()` and `restore()` methods save not only the current transformation ma
 
 ## Scribble
 <div align="center">
-<a href="http://hdl.handle.net/10900.3/OER_SHBUHNLQ"><img src="../X01_Appendix/Img/L08_V1_Bild.JPG" width="25%"/></a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/648d2e1f-51c4-4f2a-8d2e-1f51c4ff2a9b"><img src="../X01_Appendix/Img/L08_V1_Bild.JPG" width="25%"/></a>
 <a href="Material\Alley_Scribble.jpg"><img src="Material\Alley_Scribble.jpg" width="25%"/></a>
 <br/>
-<a href="http://hdl.handle.net/10900.3/OER_SHBUHNLQ"><img src="../X01_Appendix/Img/video.jpg" width="2%"/>L08 Canvas-Scribble</a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/648d2e1f-51c4-4f2a-8d2e-1f51c4ff2a9b"><img src="../X01_Appendix/Img/video.jpg" width="2%"/>L08 Canvas-Scribble</a>
 </div>
 
 
 
 ## Activity diagram
 <div align="center">
-<a href="http://hdl.handle.net/10900.3/OER_BKILGHVL"><img src="../X01_Appendix/Img/L08_V2_Bild.JPG" width="25%"/></a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/8d424a78-581e-43b2-824a-78581e63b2e0"><img src="../X01_Appendix/Img/L08_V2_Bild.JPG" width="25%"/></a>
 <a href="Material\Alley_ActivityDiagram.jpg"><img src="Material\Alley_ActivityDiagram.jpg" width="25%"/></a>
 <br/>
-<a href="http://hdl.handle.net/10900.3/OER_BKILGHVL"><img src="../X01_Appendix/Img/video.jpg" width="2%"/>L08 Canvas: Activity diagram</a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/8d424a78-581e-43b2-824a-78581e63b2e0"><img src="../X01_Appendix/Img/video.jpg" width="2%"/>L08 Canvas: Activity diagram</a>
 </div>
 
 
 
 ## Implementation of the background
 <div align="center">
-<a href="http://hdl.handle.net/10900.3/OER_XQZRKOBR"><img src="../X01_Appendix/Img/L08_V3_Bild.JPG" width="25%"/></a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/5e48381e-700d-4266-8838-1e700d0266b3"><img src="../X01_Appendix/Img/L08_V3_Bild.JPG" width="25%"/></a>
 <br/>
-<a href="http://hdl.handle.net/10900.3/OER_XQZRKOBR"><img src="../X01_Appendix/Img/video.jpg" width="2%"/>L08 Canvas: Implementation I</a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/5e48381e-700d-4266-8838-1e700d0266b3"><img src="../X01_Appendix/Img/video.jpg" width="2%"/>L08 Canvas: Implementation I</a>
 </div>
 
 
 ## Implementation of the cloud
 <div align="center">
-<a href="http://hdl.handle.net/10900.3/OER_YFYTDWCV"><img src="../X01_Appendix/Img/L08_V4_Bild.JPG" width="25%"/></a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/d775a3e0-a68a-4937-b5a3-e0a68a993736"><img src="../X01_Appendix/Img/L08_V4_Bild.JPG" width="25%"/></a>
 <br/>
-<a href="http://hdl.handle.net/10900.3/OER_YFYTDWCV"><img src="../X01_Appendix/Img/video.jpg" width="2%"/>L08 Canvas: Implementation II</a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/d775a3e0-a68a-4937-b5a3-e0a68a993736"><img src="../X01_Appendix/Img/video.jpg" width="2%"/>L08 Canvas: Implementation II</a>
 </div>
 
 
 ## Activity diagram for the mountains
 <div align="center">
-<a href="http://hdl.handle.net/10900.3/OER_CMDSHKDM"><img src="../X01_Appendix/Img/L08_V5_Bild.JPG" width="25%"/></a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/03657ba0-2d5a-4513-a57b-a02d5ab51333"><img src="../X01_Appendix/Img/L08_V5_Bild.JPG" width="25%"/></a>
 <a href="Material\Alley_ActivityDiagram-Mountains.jpg"><img src="Material\Alley_ActivityDiagram-Mountains.jpg" width="25%"/></a>
 <br/>
-<a href="http://hdl.handle.net/10900.3/OER_CMDSHKDM"><img src="../X01_Appendix/Img/video.jpg" width="2%"/>L08 Canvas: Activity diagram mountains</a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/03657ba0-2d5a-4513-a57b-a02d5ab51333"><img src="../X01_Appendix/Img/video.jpg" width="2%"/>L08 Canvas: Activity diagram mountains</a>
 </div>
 
 
 
 ## Implementation of the mountains
 <div align="center">
-<a href="http://hdl.handle.net/10900.3/OER_BARAOYLQ"><img src="../X01_Appendix/Img/L08_V6_Bild.JPG" width="25%"/></a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/455457bc-dc2d-43be-9457-bcdc2d03be4a"><img src="../X01_Appendix/Img/L08_V6_Bild.JPG" width="25%"/></a>
 <br/>
-<a href="http://hdl.handle.net/10900.3/OER_BARAOYLQ"><img src="../X01_Appendix/Img/video.jpg" width="2%"/>L08 Canvas: Implementation Mountains</a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/455457bc-dc2d-43be-9457-bcdc2d03be4a"><img src="../X01_Appendix/Img/video.jpg" width="2%"/>L08 Canvas: Implementation Mountains</a>
 </div>
 
 
