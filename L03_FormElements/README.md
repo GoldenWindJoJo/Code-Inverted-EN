@@ -92,39 +92,39 @@ Customers can spontaneously order a cocktail here via a web form, which will be 
 Quickly draw a small use case diagram again. Try it yourself before you watch the video. 
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_ROTBOJQE"><img src="../X01_Appendix/Img/L03_V1_Bild.JPG" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/ffcce2cc-6a89-4bef-8ce2-cc6a89bbef54"><img src="../X01_Appendix/Img/L03_V1_Bild.JPG" width="25%"/></a>
   <a href="Material/CocktailBar_UseCaseDiagram.jpg"><img src="Material/CocktailBar_UseCaseDiagram.jpg" width="25%"/></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_ROTBOJQE"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L03 FormLements: Use Case Diagram</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/ffcce2cc-6a89-4bef-8ce2-cc6a89bbef54"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L03 FormLements: Use Case Diagram</a>
 </div> 
 
 ## Sketch: User Interface 
 The user interface is now becoming a bit more complex. Create a sketch and think about which tags, attributes and listeners you need. Invest a little time in designing an initial draft yourself before you watch the video.
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_ZVWFIXVL"><img src="../X01_Appendix/Img/L03_V2_Bild.JPG" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/a6f931c9-c29a-4865-b931-c9c29a386506"><img src="../X01_Appendix/Img/L03_V2_Bild.JPG" width="25%"/></a>
   <a href="Material/CocktailBar_UI-Scribble.jpg"><img src="Material/CocktailBar_UI-Scribble.jpg" width="25%"/></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_ZVWFIXVL"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L03 FormLements: UI-Scribble</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/a6f931c9-c29a-4865-b931-c9c29a386506"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L03 FormLements: UI-Scribble</a>
 </div>
 
 ## Activity Diagrams
 At this point, you have already roughly designed what should happen and how it should be presented. Now develop an activity diagram again to define how everything works. Start again from the events and move from the coarse to the fine. At the beginning, do not worry too much about details; instead, break large problems down into smaller ones. Try it yourself before you watch the video.
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_VUTEAUWS"><img src="../X01_Appendix/Img/L03_V3_Bild.JPG" width="25%"/></a> 
+  <a href="https://www.zoerr.de/edu-sharing/components/render/dc615f50-388a-4e0a-a15f-50388ace0ad6"><img src="../X01_Appendix/Img/L03_V3_Bild.JPG" width="25%"/></a> 
   <a href="Material/CocktailBar_ActivityDiagram.jpg"><img src="Material/CocktailBar_ActivityDiagram.jpg" width="25%"/></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_VUTEAUWS"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L03 FormLements: Activity Diagram</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/dc615f50-388a-4e0a-a15f-50388ace0ad6"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L03 FormLements: Activity Diagram</a>
 </div>
 
 ## Implementation I
 Now try your hand at the implementation. Watch the video at the latest when you start working on the order summary. There are a few more tips there.
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_PSXQYBNK"><img src="../X01_Appendix/Img/L03_V4_Bild.JPG" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/714f3c91-fe54-4640-8f3c-91fe54964000"><img src="../X01_Appendix/Img/L03_V4_Bild.JPG" width="25%"/></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_PSXQYBNK"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L03 FormLements: Implementation I</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/714f3c91-fe54-4640-8f3c-91fe54964000"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L03 FormLements: Implementation I</a>
 </div>
 
 # FormData
@@ -162,10 +162,10 @@ Each `entry` object is thus a small array with two entries: at position 0 a stri
 ## Implementation II
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_UDZAJFTH"><img src="../X01_Appendix/Img/L03_V4_2_Bild.JPG" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/2a8cd25f-cb6d-4607-8cd2-5fcb6d360713"><img src="../X01_Appendix/Img/L03_V4_2_Bild.JPG" width="25%"/></a>
   <a href="Material/CocktailBar_UI-Scribble2.jpg"><img src="Material/CocktailBar_UI-Scribble2.jpg" width="25%"/></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_UDZAJFTH"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L03 FormLements: Implementation 2</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/2a8cd25f-cb6d-4607-8cd2-5fcb6d360713"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L03 FormLements: Implementation 2</a>
 </div>   
 
 > Attention:   
