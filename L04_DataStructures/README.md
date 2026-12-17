@@ -25,9 +25,9 @@ Two things follow from the above:
 - they must be given a way to adjust the menu without interfering with the actual application  
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_GFOXPPRS"><img src="../X01_Appendix/Img/L04_V1_Bild.JPG" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/776ed131-dffb-4817-aed1-31dffb781703"><img src="../X01_Appendix/Img/L04_V1_Bild.JPG" width="25%"/></a>
 <a href="Material\CocktailBar_UseCaseDiagram.jpg"><img src="Material\CocktailBar_UseCaseDiagram.jpg" width="25%"/></a><br/>
-<a href="http://hdl.handle.net/10900.3/OER_GFOXPPRS"><img src="../X01_Appendix/Img/video.jpg" width="3%"/>L04 Use Case Diagram</a><br/>
+<a href="https://www.zoerr.de/edu-sharing/components/render/776ed131-dffb-4817-aed1-31dffb781703"><img src="../X01_Appendix/Img/video.jpg" width="3%"/>L04 Use Case Diagram</a><br/>
 </div>
 
 ## Algorithms and Data Structures
@@ -45,10 +45,10 @@ Considering them separately leads to good data structures that can also be proce
 The cocktail bar works quite well, but it is completely inflexible and leaves the bartender out of the loop. It is therefore desirable that the page essentially stays the same, but is not derived from a static HTML file; instead, it should be generated dynamically based on data that the bartender can maintain themselves. A simple option is to provide them with a special, simply structured text file into which they can enter their data following a clear pattern. So they should not be confronted with chaos that demands genius, but with order.
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_MRBDUWIR"><img src="../X01_Appendix/Img/L04_V2_Bild.JPG" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/bd185934-260c-4b7e-9859-34260c9b7e32"><img src="../X01_Appendix/Img/L04_V2_Bild.JPG" width="25%"/></a>
 <a href="Material\CocktailBar_DataStructures.jpg"><img src="Material\CocktailBar_DataStructures.jpg" width="25%"/></a>
   <br/>
-<a href="http://hdl.handle.net/10900.3/OER_MRBDUWIR"><img src="../X01_Appendix/Img/video.jpg" width="3%"/>L04 Datenstruktur</a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/bd185934-260c-4b7e-9859-34260c9b7e32"><img src="../X01_Appendix/Img/video.jpg" width="3%"/>L04 Datenstruktur</a>
 </div>
 
 ## Generation of the Form
@@ -60,8 +60,8 @@ It therefore seems more sensible to remove only the descriptions of the dynamic 
 
 
 <div align="center">
-<a href="http://hdl.handle.net/10900.3/OER_RMJGXPFC"><img src="../X01_Appendix/Img/L04_V3_Bild.JPG" width="25%"/></a>
-<a href="http://hdl.handle.net/10900.3/OER_RMJGXPFC"><br/><img src="../X01_Appendix/Img/video.jpg" width="3%"/>L04 Generierung des Formulars</a> <br/> 
+<a href="https://www.zoerr.de/edu-sharing/components/render/e0ed8762-1214-49f0-ad87-62121409f0f9"><img src="../X01_Appendix/Img/L04_V3_Bild.JPG" width="25%"/></a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/e0ed8762-1214-49f0-ad87-62121409f0f9"><br/><img src="../X01_Appendix/Img/video.jpg" width="3%"/>L04 Generierung des Formulars</a> <br/> 
 <a href="Material\CocktailBar_UI-Scribble.jpg"><img src="Material\CocktailBar_UI-Scribble.jpg" width="25%"/></a>
 <a href="Material\CocktailBar_ActivityDiagram.jpg"><img src="Material\CocktailBar_ActivityDiagram.jpg" width="25%"/></a>
 <a href="Material\CocktailBar_ActivityDiagram_generateContent.jpg"><img src="Material\CocktailBar_ActivityDiagram_generateContent.jpg" width="25%"/></a>
@@ -72,14 +72,14 @@ It therefore seems more sensible to remove only the descriptions of the dynamic 
 ## Implementation I
 
 <div align="center"> 
-  <a href="http://hdl.handle.net/10900.3/OER_DOUCTCEZ"><img src="../X01_Appendix/Img/L04_V4_Bild.JPG" width="25%"/></a><br/>
-<a href="http://hdl.handle.net/10900.3/OER_DOUCTCEZ"><img src="../X01_Appendix/Img/video.jpg" width="3%"/>L04 Implementation 1</a>  
+  <a href="https://www.zoerr.de/edu-sharing/components/render/fcf32265-ba47-4c30-b322-65ba472c30d6"><img src="../X01_Appendix/Img/L04_V4_Bild.JPG" width="25%"/></a><br/>
+<a href="https://www.zoerr.de/edu-sharing/components/render/fcf32265-ba47-4c30-b322-65ba472c30d6"><img src="../X01_Appendix/Img/video.jpg" width="3%"/>L04 Implementation 1</a>  
 </div>
 
 ## Implementation II
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_TPHTKHOI"><img src="../X01_Appendix/Img/L04_V5_Bild.JPG" width="25%"/></a><br/>
-<a href="http://hdl.handle.net/10900.3/OER_TPHTKHOI"><img src="../X01_Appendix/Img/video.jpg" width="3%"/>L05 Implementation 2</a>  
+  <a href="https://www.zoerr.de/edu-sharing/components/render/9ca23b3c-655b-4a10-a23b-3c655b8a1076"><img src="../X01_Appendix/Img/L04_V5_Bild.JPG" width="25%"/></a><br/>
+<a href="https://www.zoerr.de/edu-sharing/components/render/9ca23b3c-655b-4a10-a23b-3c655b8a1076"><img src="../X01_Appendix/Img/video.jpg" width="3%"/>L05 Implementation 2</a>  
 </div>
 
 ## Refactoring
