@@ -157,27 +157,27 @@ For each object type, you then ask yourself the following questions, where "it" 
 The first two questions lead you directly to the representation of the individual classes in the diagram. Let's start with the asteroids...
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_KBWGATWN"><img src="../X01_Appendix/Img/L09_V1_Bild.JPG" width="25%"/></a> 
+  <a href="https://www.zoerr.de/edu-sharing/components/render/65dc2e9a-0854-4fa9-9c2e-9a0854afa98d"><img src="../X01_Appendix/Img/L09_V1_Bild.JPG" width="25%"/></a> 
   <a href="Material/Asteroids_ClassDiagram.jpg"><img src="Material/Asteroids_ClassDiagram.jpg" width="25%"></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_KBWGATWN"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L09 Classes: Class diagram</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/65dc2e9a-0854-4fa9-9c2e-9a0854afa98d"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L09 Classes: Class diagram</a>
 </div>
 
 ## Activity Diagram
 You can now design the individual methods using activity diagrams.
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_PNFVRAMC"><img src="../X01_Appendix/Img/L09_V2_Bild.JPG" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/68e9f7d1-0943-4dcb-a9f7-d10943ddcb74"><img src="../X01_Appendix/Img/L09_V2_Bild.JPG" width="25%"/></a>
   <a href="Material/Asteroids_ActivityDiagram-Asteroid.jpg"><img src="Material/Asteroids_ActivityDiagram-Asteroid.jpg" width="25%"></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_PNFVRAMC"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L09 Classes: Activity diagram Asteroid</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/68e9f7d1-0943-4dcb-a9f7-d10943ddcb74"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L09 Classes: Activity diagram Asteroid</a>
 </div>
 
 ## Implementation
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_XFJJRZUC"><img src="../X01_Appendix/Img/L09_V3_Bild.JPG" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/31430d57-a9f3-44f5-830d-57a9f334f504"><img src="../X01_Appendix/Img/L09_V3_Bild.JPG" width="25%"/></a>
   <br/>   
-  <a href="http://hdl.handle.net/10900.3/OER_XFJJRZUC"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L09 Classes: Implementation Asteroid</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/31430d57-a9f3-44f5-830d-57a9f334f504"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L09 Classes: Implementation Asteroid</a>
 </div>
 
 ## Timing Signals
@@ -200,18 +200,18 @@ The instruction causes the `handler` function to be called periodically at a tim
 ## Main Program  
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_MWEVCUUT"><img src="../X01_Appendix/Img/L09_V4_Bild.JPG" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/149c1c83-1c71-44f4-9c1c-831c7184f498"><img src="../X01_Appendix/Img/L09_V4_Bild.JPG" width="25%"/></a>
   <a href="Material/Asteroids_ActivityDiagram-Main.jpg"><img src="Material/Asteroids_ActivityDiagram-Main.jpg" width="25%"></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_MWEVCUUT"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L09 Classes: Activity diagram Main Program</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/149c1c83-1c71-44f4-9c1c-831c7184f498"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L09 Classes: Activity diagram Main Program</a>
 </div>
 
 > **Note:** Not everything can be determined from the outset; you have to experiment with some aspects to get a feel for how to achieve a good user experience. During the conceptual phase, you need to assess which tests are required and how to facilitate them. You also need to be capable of developing prototypes yourself so that you can implement and test minor elements independently, without needing to employ a whole team of people!
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_XHUTJHVV"><img src="../X01_Appendix/Img/L09_V5_Bild.JPG" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/a6e7efbb-255c-4f0a-a7ef-bb255c5f0a4e"><img src="../X01_Appendix/Img/L09_V5_Bild.JPG" width="25%"/></a>
   <br/>  
-  <a href="http://hdl.handle.net/10900.3/OER_XHUTJHVV"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L09 Classes: Implementation Main Program</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/a6e7efbb-255c-4f0a-a7ef-bb255c5f0a4e"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L09 Classes: Implementation Main Program</a>
 </div> 
 
 
