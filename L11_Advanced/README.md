@@ -7,11 +7,11 @@
 
 **Side note**: A solution for the final exercise of Lesson 10 using CustomEvents, which were already briefly touched upon in [Lesson 03](../L02_Events/README.md#customevents).
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_FMOQLXZU"><img src="../X01_Appendix/Img/L11_V1_Bild.jpg" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/f3c8de85-659b-480e-88de-85659bc80ee1"><img src="../X01_Appendix/Img/L11_V1_Bild.jpg" width="25%"/></a>
   <a href="Material/draw.io/Asteroids_ActivityDiagram-Ufo.svg"><img src="Material/draw.io/Asteroids_ActivityDiagram-Ufo.svg" width="13%"></a>
   <a href="Material/draw.io/Asteroids_ActivityDiagram-Main_2.svg"><img src="Material/draw.io/Asteroids_ActivityDiagram-Main_2.svg" width="25%"></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_FMOQLXZU"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L11 Advanced: UFOs</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/f3c8de85-659b-480e-88de-85659bc80ee1"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L11 Advanced: UFOs</a>
 </div>
 
 <hr>  
@@ -109,9 +109,9 @@ Access is permitted only for objects of the same class and their subclasses. An 
 > **Note**: In the class diagram, `protected` is marked with the `#` symbol
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_WYOSLZMG"><img src="../X01_Appendix/Img/L11_V2_Bild.jpg" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/a56fe9d6-702e-45fe-afe9-d6702e55fe81"><img src="../X01_Appendix/Img/L11_V2_Bild.jpg" width="25%"/></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_WYOSLZMG"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L11 Advanced: Updating the classes</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/a56fe9d6-702e-45fe-afe9-d6702e55fe81"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L11 Advanced: Updating the classes</a>
 </div>
 
 ### `readonly`
@@ -160,10 +160,10 @@ however, viewed from the outside, it appears as though this property is always p
 # L11.2 Asteroids reloaded
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_RDULYUHE"><img src="../X01_Appendix/Img/L11_V3_Bild.jpg" width="25%"/></a> 
+  <a href="https://www.zoerr.de/edu-sharing/components/render/961c6d16-37a6-416a-9c6d-1637a6416ae0"><img src="../X01_Appendix/Img/L11_V3_Bild.jpg" width="25%"/></a> 
   <a href="Material/draw.io/Asteroids_ClassDiagram.svg"><img src="Material/draw.io/Asteroids_ClassDiagram.svg" width="25%"></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_RDULYUHE"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L11 Advanced: Class diagram</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/961c6d16-37a6-416a-9c6d-1637a6416ae0"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L11 Advanced: Class diagram</a>
 </div>
 
 ## Enumeration types
