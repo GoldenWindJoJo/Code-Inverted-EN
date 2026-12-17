@@ -133,18 +133,18 @@ A `URLSearchParams` object can be used in much the same way as a `FormData` obje
 # Cocktail bar: Send order
 
 <div align="center">
-<a href="http://hdl.handle.net/10900.3/OER_DLGSHALR"><img src="../X01_Appendix/Img/L05_V1_Bild.JPG" width="25%"/></a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/691ae07e-ae50-4fb7-9ae0-7eae507fb757"><img src="../X01_Appendix/Img/L05_V1_Bild.JPG" width="25%"/></a>
 <a href="Material/CocktailBar_UI-Scribble.jpg"><img src="Material/CocktailBar_UI-Scribble.jpg" width="25%"/></a>
   <br/>
-<a href="http://hdl.handle.net/10900.3/OER_DLGSHALR"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L05 Client: Activity Diagram</a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/691ae07e-ae50-4fb7-9ae0-7eae507fb757"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L05 Client: Activity Diagram</a>
 </div>
 
 
 ## Implementation I
 <div align="center">
-<a href="http://hdl.handle.net/10900.3/OER_ZMJSQDTS"><img src="../X01_Appendix/Img/L05_V2_Bild.JPG" width="25%"/></a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/7db8d8a4-e69c-44a9-b8d8-a4e69c74a950"><img src="../X01_Appendix/Img/L05_V2_Bild.JPG" width="25%"/></a>
   <br/>
-<a href="http://hdl.handle.net/10900.3/OER_ZMJSQDTS"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L05 Client: Implementation I</a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/7db8d8a4-e69c-44a9-b8d8-a4e69c74a950"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L05 Client: Implementation I</a>
 </div>
 
 - [x] Update the implementation so that the order overview is cleared upon reset!
@@ -157,9 +157,9 @@ You are likely already familiar with and using the VSCode plugin LiveServer, whi
 An error now occurs during testing on the local machine. The URL is flagged as invalid because the HyperText Transfer Protocol is not being used. Browser security mechanisms come into play, preventing scripts on websites from accessing the client computer's local storage. These mechanisms are part of the Cross-Origin Resource Sharing (CORS) policy, which governs which resources from a given source are permitted to access resources from another source.
 The problem does not occur when the cocktail bar is accessed via GitHub Pages. All resources are located on the same domain—using the HTTP protocol—and access via `fetch` is permitted. Of course, it would be very tedious to have to copy the current project to a remote file server for every test during development. Instead, it is easy to turn the local development machine into a file server and then test the project under "Internet conditions." The following example uses a lightweight file server for this purpose, available at <https://www.npmjs.com/package/serve>.
 <div align="center">
-<a href="http://hdl.handle.net/10900.3/OER_ECPNTLWE"><img src="../X01_Appendix/Img/L05_V3_Bild.JPG" width="25%"/></a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/c67aa131-66f6-4e4a-baa1-3166f6ee4a79"><img src="../X01_Appendix/Img/L05_V3_Bild.JPG" width="25%"/></a>
   <br/>
-<a href="http://hdl.handle.net/10900.3/OER_ECPNTLWE"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L05 Client: Local file server</a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/c67aa131-66f6-4e4a-baa1-3166f6ee4a79"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L05 Client: Local file server</a>
 </div>
 </details>
 
@@ -181,11 +181,11 @@ There are various ways to solve the submit button problem.
 For this purpose, JavaScript provides the JSON object, which makes it easy to create an associative array based on information contained in a string. Conversely, it can also be used to generate a string representation of such an array. The JSON object offers two methods for this: `parse` and `stringify`.
 
 <div align="center">
-<a href="http://hdl.handle.net/10900.3/OER_CRBMCJPT"><img src="../X01_Appendix/Img/L05_V4_Bild.JPG" width="25%"/></a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/1608f2bb-7291-4869-88f2-bb7291886911"><img src="../X01_Appendix/Img/L05_V4_Bild.JPG" width="25%"/></a>
 <a href="Material/CocktailBar_ActivityDiagram.jpg"><img src="Material/CocktailBar_ActivityDiagram.jpg" width="25%"/></a>
 <a href="Material/CocktailBar_ActivityDiagram_Client.jpg"><img src="Material/CocktailBar_ActivityDiagram_Client.jpg" width="25%"/></a>
   <br/>
-<a href="http://hdl.handle.net/10900.3/OER_CRBMCJPT"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L05 Client: Diagrams</a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/1608f2bb-7291-4869-88f2-bb7291886911"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L05 Client: Diagrams</a>
 </div>
 
 > **Notice:** The video uses the term "marker," but the correct term according to the UML standard is "connector.""
@@ -193,9 +193,9 @@ For this purpose, JavaScript provides the JSON object, which makes it easy to cr
 ## Implementation II
 
 <div align="center">
-<a href="http://hdl.handle.net/10900.3/OER_IBOVUHND"><img src="../X01_Appendix/Img/L05_V5_Bild.JPG" width="25%"/></a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/1569d687-9f9e-42a7-a9d6-879f9e42a7d9"><img src="../X01_Appendix/Img/L05_V5_Bild.JPG" width="25%"/></a>
 <br/>
-<a href="http://hdl.handle.net/10900.3/OER_IBOVUHND"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L05 Client: Implementation II</a>
+<a href="https://www.zoerr.de/edu-sharing/components/render/1569d687-9f9e-42a7-a9d6-879f9e42a7d9"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L05 Client: Implementation II</a>
 </div>
 
 > **Notice:** There is already a wealth of free JSON editors that could be provided to the bartender to edit the menu with minimal errors.
