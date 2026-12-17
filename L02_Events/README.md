@@ -124,49 +124,49 @@ Creating ransom notes by hand is tedious. So it becomes an interesting business 
 With the help of a use case diagram, you first create a rough overview of the requirements for your application. This is very quick and greatly helps with the conceptual design. 
 
 <div align="center">
-   <a href="http://hdl.handle.net/10900.3/OER_CXSBWOSW"><img src="../X01_Appendix/Img/L02_V1_Bild.JPG" width="25%"/></a>
+   <a href="https://www.zoerr.de/edu-sharing/components/render/8ba9027f-748d-44a5-a902-7f748d84a524"><img src="../X01_Appendix/Img/L02_V1_Bild.JPG" width="25%"/></a>
   <a href="Material/BlackmailerCompanion_UseCaseDiagram.jpg"><img src="Material/BlackmailerCompanion_UseCaseDiagram.jpg" width="25%"/></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_CXSBWOSW"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L02 Events: Anwendungsfalldiagram</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/8ba9027f-748d-44a5-a902-7f748d84a524"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L02 Events: Anwendungsfalldiagram</a>
 </div>
 
 ## Sketch: User Interface
 Next, you create a sketch of the appearance of the application. This will already reveal quite a bit about the required underlying structure. You annotate the sketch with the HTML tags and attributes that seem appropriate. Distinguish between static and dynamic elements and properties. For the dynamic parts, you already note where listeners should be installed and which events should be linked to which activities. Check whether all interaction possibilities required to realize the use cases are covered.
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_BOIFLJAE"><img src="../X01_Appendix/Img/L02_V2_Bild.JPG" width="25%"/></a>  
+  <a href="https://www.zoerr.de/edu-sharing/components/render/85e150c5-3971-4020-a150-c53971302081"><img src="../X01_Appendix/Img/L02_V2_Bild.JPG" width="25%"/></a>  
   <a href="Material/BlackmailerCompanion_UI-Scribble.jpg"><img src="Material/BlackmailerCompanion_UI-Scribble.jpg" width="25%"/></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_BOIFLJAE"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L02 Events: UI-Scribble</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/85e150c5-3971-4020-a150-c53971302081"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L02 Events: UI-Scribble</a>
 </div>
 
 ## Activity Diagrams
 At this point, you have already captured the key activities, the involved elements, and the events to be evaluated from the user’s perspective. Now you switch to the system’s perspective and define how it should operate. For this, you now use activity diagrams. Each event serves as a signal reception that starts an activity.
 Begin again with an overview of the activities. Then, take each activity in turn and refine it. Repeat this process until you arrive at atomic actions that can be implemented directly as program statements. At first, you will probably need to research these statements.  
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_HFILWFPA"><img src="../X01_Appendix/Img/L02_V3_Bild.JPG" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/c043f599-7deb-4e18-83f5-997debbe1882"><img src="../X01_Appendix/Img/L02_V3_Bild.JPG" width="25%"/></a>
   <a href="Material/BlackmailerCompanion_ActivityDiagram.jpg"><img src="Material/BlackmailerCompanion_ActivityDiagram.jpg" width="25%"/></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_HFILWFPA"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L02 Events: Aktivitätsdiagramm1</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/c043f599-7deb-4e18-83f5-997debbe1882"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L02 Events: Aktivitätsdiagramm1</a>
 </div>
 
 ## Implementation
 Once you feel that your conceptual design covers everything needed for a first implementation of the application, you can start coding.
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_UTUDZVWF"><img src="../X01_Appendix/Img/L02_V4_Bild.JPG" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/174f7d9c-bf19-4768-8f7d-9cbf19f76872"><img src="../X01_Appendix/Img/L02_V4_Bild.JPG" width="25%"/></a>
   <a href="Material/BlackmailerCompanion_ActivityDiagram2.jpg"><img src="Material/BlackmailerCompanion_ActivityDiagram2.jpg" width="25%"/></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_UTUDZVWF"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L02 Events: Aktivitätsdiagramm2</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/174f7d9c-bf19-4768-8f7d-9cbf19f76872"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L02 Events: Aktivitätsdiagramm2</a>
 </div>
 
 ## Testing
 During implementation, the program is tested repeatedly. It is important to implement in such a way that errors are not only discovered in a final test, but that you always have runnable intermediate versions which are stored in the code repository.  
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_GUVDTCKB"><img src="../X01_Appendix/Img/L02_V5_Bild.JPG" width="25%"/></a> 
+  <a href="https://www.zoerr.de/edu-sharing/components/render/62647bcc-3bf8-46e5-a47b-cc3bf8a6e533"><img src="../X01_Appendix/Img/L02_V5_Bild.JPG" width="25%"/></a> 
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_GUVDTCKB"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L02 Events: Testing</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/62647bcc-3bf8-46e5-a47b-cc3bf8a6e533"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L02 Events: Testing</a>
 </div>
 
 ## Iterative Workflow
