@@ -52,19 +52,19 @@ Asteroids is being further developed with the above-mentioned principles in mind
 
 ## Extension of the class diagram
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_QHHUCSHA"><img src="../X01_Appendix/Img/L10_V1_Bild.jpg" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/22d1eba3-0bc6-48e2-91eb-a30bc688e23f"><img src="../X01_Appendix/Img/L10_V1_Bild.jpg" width="25%"/></a>
   <a href="Material/Asteroids_ClassDiagram.jpg"><img src="Material/Asteroids_ClassDiagram.jpg" width="25%"></a>
   <a href="Material/Asteroids_ActivityDiagram-Moveable.jpg"><img src="Material/Asteroids_ActivityDiagram-Moveable.jpg" width="25%"></a>
   <a href="Material/Asteroids_ActivityDiagram-Asteroid.jpg"><img src="Material/Asteroids_ActivityDiagram-Asteroid.jpg" width="25%"></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_QHHUCSHA"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L10 Inheritance: Class diagram</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/22d1eba3-0bc6-48e2-91eb-a30bc688e23f"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L10 Inheritance: Class diagram</a>
 </div>
 
 ## Implementation Moveable, refactoring Asteroid  
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_PJXZSGZX"><img src="../X01_Appendix/Img/L10_V2_Bild.jpg" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/252ae850-baed-4961-aae8-50baed3961ff"><img src="../X01_Appendix/Img/L10_V2_Bild.jpg" width="25%"/></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_PJXZSGZX"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L10 Inheritance: Implementation 1</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/252ae850-baed-4961-aae8-50baed3961ff"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L10 Inheritance: Implementation 1</a>
 </div>
 
 > **`extends`** extends a superclass with a subclass!
@@ -111,18 +111,18 @@ moveables.push(new Projectile(new Vector(0, 0), new Vector(0, 0)));
 ## Activity diagram main program  
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_TAIUWVMJ"><img src="../X01_Appendix/Img/L10_V3_Bild.jpg" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/b095e81d-1cea-4949-95e8-1d1cea4949d4"><img src="../X01_Appendix/Img/L10_V3_Bild.jpg" width="25%"/></a>
   <a href="Material/Asteroids_ActivityDiagram-Main.jpg"><img src="Material/Asteroids_ActivityDiagram-Main.jpg" width="25%"></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_TAIUWVMJ"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L10 Inheritance: Activity diagram main program</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/b095e81d-1cea-4949-95e8-1d1cea4949d4"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L10 Inheritance: Activity diagram main program</a>
 </div>
 
 ## Implementation using polymorphism
 
 <div align="center">
-  <a href="http://hdl.handle.net/10900.3/OER_IVAAHJUM"><img src="../X01_Appendix/Img/L10_V4_Bild.jpg" width="25%"/></a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/5038d62b-a57b-47c5-b8d6-2ba57b07c522"><img src="../X01_Appendix/Img/L10_V4_Bild.jpg" width="25%"/></a>
   <br/>
-  <a href="http://hdl.handle.net/10900.3/OER_IVAAHJUM"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L10 Inheritance: Implementation 2</a>
+  <a href="https://www.zoerr.de/edu-sharing/components/render/5038d62b-a57b-47c5-b8d6-2ba57b07c522"><img src="../X01_Appendix/Img/video.jpg" width="3%"/> L10 Inheritance: Implementation 2</a>
 </div>
 
 > **`a instanceof B`** checks whether the object `a` is an instance of the class `B`.
